@@ -1,0 +1,46 @@
+
+> app@0.1.0 dev
+> next dev
+
+   ▲ Next.js 16.0.10 (Turbopack)
+   - Local:         http://localhost:3000
+   - Network:       http://192.168.0.2:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1079ms
+ ○ Compiling / ...
+ GET / 200 in 4.9s (compile: 4.6s, render: 294ms)
+ POST /api/analyze 200 in 2.5s (compile: 497ms, render: 2.0s)
+ ✓ Compiled in 17ms
+ GET / 200 in 185ms (compile: 86ms, render: 100ms)
+ GET / 200 in 148ms (compile: 67ms, render: 81ms)
+ GET / 200 in 85ms (compile: 6ms, render: 79ms)
+Analyzing with context: {
+  url: 'https://example.com',
+  goal: 'Getting leads',
+  audience: 'B2B businesses',
+  platform: 'Webflow'
+}
+ POST /api/analyze 200 in 2.1s (compile: 62ms, render: 2.0s)
+ GET / 200 in 1065ms (compile: 649ms, render: 417ms)
+ POST /api/analyze 200 in 6.7s (compile: 6.3s, render: 345ms)
+ GET / 200 in 60ms (compile: 7ms, render: 53ms)
+ POST /api/analyze 200 in 149ms (compile: 6ms, render: 143ms)
+ GET / 200 in 176ms (compile: 84ms, render: 92ms)
+ POST /api/analyze 200 in 356ms (compile: 194ms, render: 161ms)
+ GET / 200 in 57ms (compile: 3ms, render: 54ms)
+ GET / 200 in 152ms (compile: 87ms, render: 65ms)
+ POST /api/analyze 200 in 127ms (compile: 3ms, render: 125ms)
+ GET / 200 in 60ms (compile: 3ms, render: 57ms)
+ GET / 200 in 45ms (compile: 4ms, render: 41ms)
+ POST /api/analyze 200 in 130ms (compile: 3ms, render: 127ms)
+ GET / 200 in 40ms (compile: 3ms, render: 37ms)
+ GET / 200 in 60ms (compile: 5ms, render: 55ms)
+ POST /api/analyze 200 in 143ms (compile: 3ms, render: 140ms)
+ GET / 200 in 62ms (compile: 3ms, render: 59ms)
+ POST /api/analyze 400 in 10ms (compile: 3ms, render: 6ms)
